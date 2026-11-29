@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T13:12:11.442Z",
+ "updated_at": "2026-11-29T21:21:13.354Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-11-29T13:12:11.292Z",
+  "fetched_at": "2026-11-29T21:21:13.312Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
    "points": 1,
@@ -48,7 +48,7 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-11-29T13:12:10.908Z",
+  "fetched_at": "2026-11-29T21:21:13.102Z",
   "items": []
  }
 }
