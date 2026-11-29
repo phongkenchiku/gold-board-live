@@ -79,34 +79,35 @@
   .timeline { height:22px; flex:none; position:relative; margin-top:4px; border-radius:5px; overflow:hidden; }
   .timeline canvas { position:absolute; inset:0; width:100%; height:100%; }
   /* ---------- right column ---------- */
-  .side { display:flex; flex-direction:column; gap:8px; min-height:0; overflow:hidden; }
-  .strategy { padding:9px 14px 10px; border:1.5px solid #4a4230; }
+  .side { display:flex; flex-direction:column; gap:6px; min-height:0; overflow:hidden; }
+  .strategy { padding:7px 14px 8px; border:1.5px solid #4a4230; }
   .strategy .st-head { display:flex; align-items:center; justify-content:space-between; }
   .strategy .st-title { font-size:14px; font-weight:800; letter-spacing:1.6px; color:#e8c766; }
-  .strategy .headline { font-size:27px; font-weight:800; line-height:1.12; margin-top:4px; }
+  .strategy .headline { font-size:26px; font-weight:800; line-height:1.1; margin-top:3px; }
   .strategy .headline.sell { color:#ff6d6d; } .strategy .headline.buy { color:#3ddc97; }
-  .strategy .ez { margin-top:7px; display:flex; align-items:baseline; gap:12px; }
+  .strategy .ez { margin-top:5px; display:flex; align-items:baseline; gap:12px; }
   .strategy .ez .lbl { font-size:12.5px; color:#c9c4b2; }
-  .strategy .ez .val { font-size:25px; font-weight:800; color:#f0e9d2; }
+  .strategy .ez .val { font-size:23px; font-weight:800; color:#f0e9d2; }
   .strategy .ez .alt { font-size:13px; color:#c9c4b2; } .strategy .ez .alt b { color:#f0d060; }
-  .strategy .conds { margin-top:7px; }
+  .strategy .conds { margin-top:5px; }
   .strategy .conds .cl { font-size:12px; font-weight:700; letter-spacing:1px; color:#a9a48f; margin-bottom:2px; }
-  .strategy .conds li { font-size:12px; line-height:1.35; color:#ddd8c6; list-style:none; padding-left:13px; position:relative; }
+  .strategy .conds li { font-size:12px; line-height:1.26; color:#ddd8c6; list-style:none; padding-left:13px; position:relative; }
   .strategy .conds li::before { content:"•"; position:absolute; left:2px; color:#e8c766; }
-  .strategy .tps { margin-top:8px; border-top:1px dashed #3a443a; padding-top:7px; display:flex; flex-direction:column; gap:3px; }
+  .strategy .tps { margin-top:5px; border-top:1px dashed #3a443a; padding-top:5px; display:flex; flex-direction:column; gap:2px; }
   .strategy .tp { display:flex; align-items:baseline; font-size:14.5px; }
   .strategy .tp .k { width:100px; flex:none; color:#a9a48f; font-weight:700; font-size:12.5px; letter-spacing:.5px; }
   .strategy .tp .v { font-weight:800; color:#5fd9ae; }
   .strategy .tp.selldir .v { color:#ff8f8f; }
   .strategy .tp.ext .v { color:#e8c766; }
-  .strategy .sl { margin-top:8px; background:rgba(229,72,77,.13); border:1px solid rgba(229,72,77,.55); border-radius:7px; padding:5px 10px; display:flex; gap:10px; align-items:baseline; }
+  .strategy .sl { margin-top:5px; background:rgba(229,72,77,.13); border:1px solid rgba(229,72,77,.55); border-radius:7px; padding:4px 10px; display:flex; gap:10px; align-items:baseline; }
   .strategy .sl .k { font-size:12.5px; font-weight:700; color:#ff8f8f; letter-spacing:.5px; }
   .strategy .sl .v { font-size:16.5px; font-weight:800; color:#ffb3b3; }
+  .strategy .inv { margin-top:4px; font-size:12.5px; font-weight:700; color:#ff9d5c; }
   .strategy .fallback { font-size:12.5px; line-height:1.45; color:#ddd8c6; }
-  .scen { padding:8px 14px 9px; }
-  .scen .sh { font-size:15.5px; font-weight:800; line-height:1.2; }
+  .scen { padding:6px 14px 7px; }
+  .scen .sh { font-size:15.5px; font-weight:800; line-height:1.1; }
   .scen.sell .sh { color:#ff8f8f; } .scen.buy .sh { color:#5fd9ae; }
-  .scen .sl2 { font-size:12px; line-height:1.38; color:#ddd8c6; margin-top:2px; }
+  .scen .sl2 { font-size:12px; line-height:1.29; color:#ddd8c6; margin-top:1px; }
   .scen .sl2 b { color:#f0e9d2; }
   .news { padding:8px 14px 9px; }
   .news .nh { font-size:13px; font-weight:800; letter-spacing:1.2px; color:#e8c766; margin-bottom:4px; }
@@ -698,7 +699,10 @@ function buildScenarios(trend, zones, atr, price, ctx) {
     s.entry = `Vùng vào: ${zoneStr(main)}${s.entry_alt_zone ? ` (tốt hơn ${zoneStr(s.entry_alt_zone)})` : ''}`;
     s.conditions = 'Điều kiện: ' + s.conditions_list.join('; ') + '.';
     s.targets = 'Mục tiêu: ' + s.tps.map((t) => t.text).join(' → ');
-    s.invalidation = `Vô hiệu: Nến M15 đóng trên ${fmt(s.sl_zone[1])}.`;
+    /* Invalidation at the anchor zone edge, not the SL edge (Phong,
+     * 2026-11-27): an M15 close beyond the entry/OTE zone means the
+     * fade idea is dead before price ever reaches the stop. */
+    s.invalidation = `Vô hiệu: Nến M15 đóng trên ${fmt(anchor[1])}.`;
     s.note = 'Lưu ý: Chờ nến xác nhận tại vùng rồi mới vào lệnh.';
     return s;
   };
@@ -723,7 +727,10 @@ function buildScenarios(trend, zones, atr, price, ctx) {
     s.entry = `Vùng vào: ${zoneStr(main)}${s.entry_alt_zone ? ` (tốt hơn ${zoneStr(s.entry_alt_zone)})` : ''}`;
     s.conditions = 'Điều kiện: ' + s.conditions_list.join('; ') + '.';
     s.targets = 'Mục tiêu: ' + s.tps.map((t) => t.text).join(' → ');
-    s.invalidation = `Vô hiệu: Nến M15 đóng dưới ${fmt(s.sl_zone[0])}.`;
+    /* Invalidation at the anchor zone edge, not the SL edge (Phong,
+     * 2026-11-27): an M15 close beyond the entry/OTE zone means the
+     * fade idea is dead before price ever reaches the stop. */
+    s.invalidation = `Vô hiệu: Nến M15 đóng dưới ${fmt(anchor[0])}.`;
     s.note = 'Lưu ý: Chờ nến xác nhận tại vùng rồi mới vào lệnh.';
     return s;
   };
@@ -1413,8 +1420,9 @@ function renderStrategy(d){
   }
   if (s.sl_zone){
     html += '<div class="sl"><span class="k">SL THAM KHẢO</span><span class="v">' + fmtRange(s.sl_zone) + "</span></div>";
-  } else if (s.invalidation){
-    html += '<div class="fallback" style="margin-top:6px;"><b>Vô hiệu:</b> ' + stripLbl(s.invalidation, "Vô hiệu") + "</div>";
+  }
+  if (s.invalidation){
+    html += '<div class="inv">⛔ HỦY KỊCH BẢN: ' + stripLbl(s.invalidation, "Vô hiệu") + "</div>";
   }
   box.innerHTML = html;
 }
@@ -1429,6 +1437,7 @@ function renderScen(elId, s){
     : [stripLbl(s.conditions, "Điều kiện")].filter(Boolean);
   conds.forEach(c => { body += '<div class="sl2">• ' + (c.length > 84 ? c.slice(0, 83) + "…" : c) + "</div>"; });
   if (s.targets) body += '<div class="sl2"><b>TP:</b> ' + stripLbl(s.targets, "Mục tiêu") + "</div>";
+  if (s.invalidation) body += '<div class="sl2" style="color:#ff9d5c;font-weight:700;">⛔ Hủy: ' + stripLbl(s.invalidation, "Vô hiệu") + "</div>";
   box.innerHTML = '<div class="sh">⚠ KỊCH BẢN ' + s.no + ": " + (s.headline || s.title || "") + "</div>" + body;
 }
 function renderNews(d){
