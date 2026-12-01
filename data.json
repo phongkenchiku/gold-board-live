@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T13:17:46.148Z",
+ "updated_at": "2026-12-01T04:06:57.338Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,31 +16,31 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-11-30T13:17:46.060Z",
+  "fetched_at": "2026-12-01T04:06:57.310Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
-   "points": 1,
+   "points": -1,
    "usd": {
     "label": "USD broad",
-    "value": 123.5978,
-    "change": 0.0725,
-    "date": "2026-11-20",
+    "value": 123.9881,
+    "change": -0.1153,
+    "date": "2026-11-27",
     "source": "FRED DTWEXBGS"
    },
    "us10y": {
     "label": "Lợi suất Mỹ 10Y",
-    "value": 4.85,
-    "change": -0.06,
+    "value": 4.94,
+    "change": 0.09,
     "unit": "%",
-    "date": "2026-11-25",
+    "date": "2026-11-27",
     "source": "FRED DGS10"
    },
    "real10y": {
     "label": "Lợi suất thực 10Y",
-    "value": 2.73,
-    "change": -0.06,
+    "value": 2.79,
+    "change": 0.06,
     "unit": "%",
-    "date": "2026-11-25",
+    "date": "2026-11-27",
     "source": "FRED DFII10"
    }
   }
@@ -48,31 +48,31 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-11-30T13:17:45.820Z",
+  "fetched_at": "2026-12-01T04:06:57.186Z",
   "items": [
    {
-    "time_jst": "23:45",
-    "title": "PMI Chicago (Mỹ)",
+    "time_jst": "19:00",
+    "title": "Core Inflation Rate YoY Flash",
     "impact": "medium",
-    "forecast": 55.1
+    "forecast": 2.6
    },
    {
-    "time_jst": "00:30 01/12",
-    "title": "Dallas Fed Manufacturing Index",
+    "time_jst": "19:00",
+    "title": "Core Inflation Rate MoM Flash",
     "impact": "medium",
     "forecast": null
    },
    {
-    "time_jst": "01:30 01/12",
-    "title": "3-Month Bill Auction Allotted at High",
+    "time_jst": "00:00 02/12",
+    "title": "ISM Manufacturing Employment",
     "impact": "medium",
-    "forecast": null
+    "forecast": 52.5
    },
    {
-    "time_jst": "01:30 01/12",
-    "title": "3-Month Bill Auction Bid-to-Cover",
-    "impact": "medium",
-    "forecast": null
+    "time_jst": "00:00 02/12",
+    "title": "PMI sản xuất ISM (Mỹ)",
+    "impact": "high",
+    "forecast": 55
    }
   ]
  }
