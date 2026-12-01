@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T04:06:57.338Z",
+ "updated_at": "2026-12-01T22:43:18.441Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,10 +16,10 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-01T04:06:57.310Z",
+  "fetched_at": "2026-12-01T22:43:18.275Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
-   "points": -1,
+   "points": 1,
    "usd": {
     "label": "USD broad",
     "value": 123.9881,
@@ -29,18 +29,18 @@
    },
    "us10y": {
     "label": "Lợi suất Mỹ 10Y",
-    "value": 4.94,
-    "change": 0.09,
+    "value": 4.93,
+    "change": -0.01,
     "unit": "%",
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "source": "FRED DGS10"
    },
    "real10y": {
     "label": "Lợi suất thực 10Y",
-    "value": 2.79,
-    "change": 0.06,
+    "value": 2.78,
+    "change": -0.01,
     "unit": "%",
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "source": "FRED DFII10"
    }
   }
@@ -48,31 +48,31 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-01T04:06:57.186Z",
+  "fetched_at": "2026-12-01T22:43:18.134Z",
   "items": [
    {
-    "time_jst": "19:00",
-    "title": "Core Inflation Rate YoY Flash",
-    "impact": "medium",
-    "forecast": 2.6
+    "time_jst": "14:00",
+    "title": "Niềm tin tiêu dùng Mỹ",
+    "impact": "high",
+    "forecast": null
    },
    {
     "time_jst": "19:00",
-    "title": "Core Inflation Rate MoM Flash",
+    "title": "Tỷ lệ thất nghiệp EU",
+    "impact": "medium",
+    "forecast": 6.5
+   },
+   {
+    "time_jst": "21:00",
+    "title": "MBA 5/1 ARM Contract Rate",
     "impact": "medium",
     "forecast": null
    },
    {
-    "time_jst": "00:00 02/12",
-    "title": "ISM Manufacturing Employment",
+    "time_jst": "21:00",
+    "title": "MBA 5/1 ARM Effective Rate",
     "impact": "medium",
-    "forecast": 52.5
-   },
-   {
-    "time_jst": "00:00 02/12",
-    "title": "PMI sản xuất ISM (Mỹ)",
-    "impact": "high",
-    "forecast": 55
+    "forecast": null
    }
   ]
  }
