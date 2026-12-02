@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T22:43:18.441Z",
+ "updated_at": "2026-12-02T17:53:24.013Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-01T22:43:18.275Z",
+  "fetched_at": "2026-12-02T17:53:24.001Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
    "points": 1,
@@ -48,32 +48,7 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-01T22:43:18.134Z",
-  "items": [
-   {
-    "time_jst": "14:00",
-    "title": "Niềm tin tiêu dùng Mỹ",
-    "impact": "high",
-    "forecast": null
-   },
-   {
-    "time_jst": "19:00",
-    "title": "Tỷ lệ thất nghiệp EU",
-    "impact": "medium",
-    "forecast": 6.5
-   },
-   {
-    "time_jst": "21:00",
-    "title": "MBA 5/1 ARM Contract Rate",
-    "impact": "medium",
-    "forecast": null
-   },
-   {
-    "time_jst": "21:00",
-    "title": "MBA 5/1 ARM Effective Rate",
-    "impact": "medium",
-    "forecast": null
-   }
-  ]
+  "fetched_at": "2026-12-02T17:53:23.650Z",
+  "items": []
  }
 }
