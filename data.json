@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T09:58:36.158Z",
+ "updated_at": "2026-12-04T18:56:40.195Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-04T09:58:36.030Z",
+  "fetched_at": "2026-12-04T18:56:40.164Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
    "points": 0,
@@ -48,31 +48,13 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-04T09:58:35.863Z",
+  "fetched_at": "2026-12-04T18:56:39.838Z",
   "items": [
    {
-    "time_jst": "19:00",
-    "title": "Doanh số bán lẻ Mỹ",
+    "time_jst": "04:00",
+    "title": "Baker Hughes Gas Rig Count",
     "impact": "medium",
-    "forecast": 0.4
-   },
-   {
-    "time_jst": "22:30",
-    "title": "Average Hourly Earnings MoM",
-    "impact": "medium",
-    "forecast": 0.3
-   },
-   {
-    "time_jst": "22:30",
-    "title": "Average Hourly Earnings YoY",
-    "impact": "medium",
-    "forecast": 3
-   },
-   {
-    "time_jst": "00:00 05/12",
-    "title": "Michigan Consumer Sentiment Prel",
-    "impact": "high",
-    "forecast": 53
+    "forecast": null
    }
   ]
  }
