@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T04:40:37.342Z",
+ "updated_at": "2026-12-07T16:24:06.890Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-07T04:40:37.342Z",
+  "fetched_at": "2026-12-07T16:24:06.814Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
    "points": 0,
@@ -48,29 +48,29 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-07T04:40:37.061Z",
+  "fetched_at": "2026-12-07T16:24:06.693Z",
   "items": [
    {
-    "time_jst": "18:30",
-    "title": "Sentix Investor Confidence",
-    "impact": "medium",
-    "forecast": 1.9
-   },
-   {
-    "time_jst": "19:00",
-    "title": "Employed Persons Final",
-    "impact": "medium",
-    "forecast": null
-   },
-   {
-    "time_jst": "01:00 08/12",
+    "time_jst": "01:00",
     "title": "United States-NY Fed Consumer Expectation…",
     "impact": "medium",
     "forecast": null
    },
    {
-    "time_jst": "01:30 08/12",
+    "time_jst": "01:30",
     "title": "3-Month Bill Auction Allotted at High",
+    "impact": "medium",
+    "forecast": null
+   },
+   {
+    "time_jst": "01:30",
+    "title": "3-Month Bill Auction Bid-to-Cover",
+    "impact": "medium",
+    "forecast": null
+   },
+   {
+    "time_jst": "03:00",
+    "title": "3-Year Note Auction Allotted at High",
     "impact": "medium",
     "forecast": null
    }
