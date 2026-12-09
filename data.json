@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T02:40:17.220Z",
+ "updated_at": "2026-12-09T15:34:08.265Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-09T02:40:17.137Z",
+  "fetched_at": "2026-12-09T15:34:08.092Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
    "points": 0,
@@ -48,29 +48,29 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-09T02:40:17.034Z",
+  "fetched_at": "2026-12-09T15:34:07.680Z",
   "items": [
    {
-    "time_jst": "21:00",
-    "title": "MBA 5/1 ARM Contract Rate",
+    "time_jst": "00:30",
+    "title": "EIA Ethanol Production",
     "impact": "medium",
     "forecast": null
    },
    {
-    "time_jst": "21:00",
-    "title": "MBA 5/1 ARM Effective Rate",
+    "time_jst": "00:30",
+    "title": "EIA Ethanol Stocks",
     "impact": "medium",
     "forecast": null
    },
    {
-    "time_jst": "00:00 10/12",
-    "title": "Existing Home Sales",
+    "time_jst": "04:00",
+    "title": "Interest Rate",
     "impact": "high",
-    "forecast": 3.65
+    "forecast": 4.25
    },
    {
-    "time_jst": "00:00 10/12",
-    "title": "Existing Home Sales MoM",
+    "time_jst": "04:00",
+    "title": "Interest Rate on Reserve Balances",
     "impact": "medium",
     "forecast": null
    }
