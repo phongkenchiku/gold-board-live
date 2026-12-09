@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T17:03:40.561Z",
+ "updated_at": "2026-12-09T02:40:17.220Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,10 +16,10 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-08T17:03:40.539Z",
+  "fetched_at": "2026-12-09T02:40:17.137Z",
   "short_term": {
-   "verdict": "ĐỠ GIÁ",
-   "points": 2,
+   "verdict": "TRUNG TÍNH",
+   "points": 0,
    "usd": {
     "label": "USD broad",
     "value": 124.5892,
@@ -30,17 +30,17 @@
    "us10y": {
     "label": "Lợi suất Mỹ 10Y",
     "value": 5.01,
-    "change": -0.07,
+    "change": 0,
     "unit": "%",
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "source": "FRED DGS10"
    },
    "real10y": {
     "label": "Lợi suất thực 10Y",
-    "value": 2.9,
-    "change": -0.05,
+    "value": 2.89,
+    "change": -0.01,
     "unit": "%",
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "source": "FRED DFII10"
    }
   }
@@ -48,25 +48,31 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-08T17:03:40.391Z",
+  "fetched_at": "2026-12-09T02:40:17.034Z",
   "items": [
    {
-    "time_jst": "03:00",
-    "title": "10-Year Note Auction Allotted at High",
+    "time_jst": "21:00",
+    "title": "MBA 5/1 ARM Contract Rate",
     "impact": "medium",
     "forecast": null
    },
    {
-    "time_jst": "03:00",
-    "title": "10-Year Note Auction Bid-to-Cover",
+    "time_jst": "21:00",
+    "title": "MBA 5/1 ARM Effective Rate",
     "impact": "medium",
     "forecast": null
    },
    {
-    "time_jst": "06:30",
-    "title": "API Crude Oil Stock Change",
+    "time_jst": "00:00 10/12",
+    "title": "Existing Home Sales",
+    "impact": "high",
+    "forecast": 3.65
+   },
+   {
+    "time_jst": "00:00 10/12",
+    "title": "Existing Home Sales MoM",
     "impact": "medium",
-    "forecast": 1.5
+    "forecast": null
    }
   ]
  }
