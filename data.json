@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T15:34:08.265Z",
+ "updated_at": "2026-12-10T05:58:06.281Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-09T15:34:08.092Z",
+  "fetched_at": "2026-12-10T05:58:06.140Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
    "points": 0,
@@ -32,15 +32,15 @@
     "value": 5.01,
     "change": 0,
     "unit": "%",
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "source": "FRED DGS10"
    },
    "real10y": {
     "label": "Lợi suất thực 10Y",
-    "value": 2.89,
+    "value": 2.88,
     "change": -0.01,
     "unit": "%",
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "source": "FRED DFII10"
    }
   }
@@ -48,29 +48,29 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-09T15:34:07.680Z",
+  "fetched_at": "2026-12-10T05:58:05.961Z",
   "items": [
    {
-    "time_jst": "00:30",
-    "title": "EIA Ethanol Production",
-    "impact": "medium",
-    "forecast": null
-   },
-   {
-    "time_jst": "00:30",
-    "title": "EIA Ethanol Stocks",
-    "impact": "medium",
-    "forecast": null
-   },
-   {
-    "time_jst": "04:00",
-    "title": "Interest Rate",
+    "time_jst": "22:30",
+    "title": "Core Inflation Rate MoM",
     "impact": "high",
-    "forecast": 4.25
+    "forecast": 0.2
    },
    {
-    "time_jst": "04:00",
-    "title": "Interest Rate on Reserve Balances",
+    "time_jst": "22:30",
+    "title": "Core Inflation Rate YoY",
+    "impact": "high",
+    "forecast": 2.9
+   },
+   {
+    "time_jst": "01:30 11/12",
+    "title": "4-Week Bill Auction Allotted at High",
+    "impact": "medium",
+    "forecast": null
+   },
+   {
+    "time_jst": "01:30 11/12",
+    "title": "4-Week Bill Auction Bid-to-Cover",
     "impact": "medium",
     "forecast": null
    }
