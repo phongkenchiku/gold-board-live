@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T05:58:06.281Z",
+ "updated_at": "2026-12-10T22:25:39.013Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,10 +16,10 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-10T05:58:06.140Z",
+  "fetched_at": "2026-12-10T22:25:39.013Z",
   "short_term": {
-   "verdict": "TRUNG TÍNH",
-   "points": 0,
+   "verdict": "ĐỠ GIÁ",
+   "points": 2,
    "usd": {
     "label": "USD broad",
     "value": 124.5892,
@@ -29,18 +29,18 @@
    },
    "us10y": {
     "label": "Lợi suất Mỹ 10Y",
-    "value": 5.01,
-    "change": 0,
+    "value": 4.92,
+    "change": -0.09,
     "unit": "%",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "source": "FRED DGS10"
    },
    "real10y": {
     "label": "Lợi suất thực 10Y",
-    "value": 2.88,
-    "change": -0.01,
+    "value": 2.81,
+    "change": -0.07,
     "unit": "%",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "source": "FRED DFII10"
    }
   }
@@ -48,32 +48,7 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-10T05:58:05.961Z",
-  "items": [
-   {
-    "time_jst": "22:30",
-    "title": "Core Inflation Rate MoM",
-    "impact": "high",
-    "forecast": 0.2
-   },
-   {
-    "time_jst": "22:30",
-    "title": "Core Inflation Rate YoY",
-    "impact": "high",
-    "forecast": 2.9
-   },
-   {
-    "time_jst": "01:30 11/12",
-    "title": "4-Week Bill Auction Allotted at High",
-    "impact": "medium",
-    "forecast": null
-   },
-   {
-    "time_jst": "01:30 11/12",
-    "title": "4-Week Bill Auction Bid-to-Cover",
-    "impact": "medium",
-    "forecast": null
-   }
-  ]
+  "fetched_at": "2026-12-10T22:25:38.656Z",
+  "items": []
  }
 }
