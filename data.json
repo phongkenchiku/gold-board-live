@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T11:44:36.566Z",
+ "updated_at": "2026-12-12T04:34:49.465Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,10 +16,10 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-11T11:44:36.535Z",
+  "fetched_at": "2026-12-12T04:34:49.465Z",
   "short_term": {
-   "verdict": "ĐỠ GIÁ",
-   "points": 2,
+   "verdict": "TRUNG TÍNH",
+   "points": 0,
    "usd": {
     "label": "USD broad",
     "value": 124.5892,
@@ -29,33 +29,26 @@
    },
    "us10y": {
     "label": "Lợi suất Mỹ 10Y",
-    "value": 4.92,
-    "change": -0.09,
+    "value": 4.93,
+    "change": 0.01,
     "unit": "%",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "source": "FRED DGS10"
    },
    "real10y": {
     "label": "Lợi suất thực 10Y",
-    "value": 2.81,
-    "change": -0.07,
+    "value": 2.8,
+    "change": -0.01,
     "unit": "%",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "source": "FRED DFII10"
    }
   }
  },
  "news": {
-  "ok": true,
+  "ok": false,
   "stale": false,
-  "fetched_at": "2026-12-11T11:44:36.352Z",
-  "items": [
-   {
-    "time_jst": "04:00 12/12",
-    "title": "Baker Hughes Gas Rig Count",
-    "impact": "medium",
-    "forecast": null
-   }
-  ]
+  "fetched_at": "2026-12-12T04:34:49.171Z",
+  "items": []
  }
 }
