@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T20:11:38.262Z",
+ "updated_at": "2026-12-13T08:41:24.448Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-12T20:11:38.098Z",
+  "fetched_at": "2026-12-13T08:41:24.355Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
    "points": 0,
@@ -46,9 +46,16 @@
   }
  },
  "news": {
-  "ok": false,
+  "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-12T20:11:37.974Z",
-  "items": []
+  "fetched_at": "2026-12-13T08:41:24.151Z",
+  "items": [
+   {
+    "time_jst": "08:50 14/12",
+    "title": "Tankan Large Manufacturers Index",
+    "impact": "high",
+    "forecast": 26
+   }
+  ]
  }
 }
