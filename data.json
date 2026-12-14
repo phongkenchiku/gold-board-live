@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T00:11:50.010Z",
+ "updated_at": "2026-12-14T14:25:51.758Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -14,47 +14,33 @@
    "verdict": "ĐỠ GIÁ"
   },
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
-  "ok": true,
+  "ok": false,
   "stale": false,
-  "fetched_at": "2026-12-14T00:11:50.010Z",
+  "fetched_at": "2026-12-14T14:25:51.758Z",
   "short_term": {
-   "verdict": "TRUNG TÍNH",
-   "points": 0,
-   "usd": {
-    "label": "USD broad",
-    "value": 124.5892,
-    "change": -0.0262,
-    "date": "2026-12-04",
-    "source": "FRED DTWEXBGS"
-   },
-   "us10y": {
-    "label": "Lợi suất Mỹ 10Y",
-    "value": 4.93,
-    "change": 0.01,
-    "unit": "%",
-    "date": "2026-12-10",
-    "source": "FRED DGS10"
-   },
-   "real10y": {
-    "label": "Lợi suất thực 10Y",
-    "value": 2.8,
-    "change": -0.01,
-    "unit": "%",
-    "date": "2026-12-10",
-    "source": "FRED DFII10"
-   }
+   "verdict": "CHƯA CẬP NHẬT",
+   "points": null,
+   "usd": null,
+   "us10y": null,
+   "real10y": null
   }
  },
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-14T00:11:49.795Z",
+  "fetched_at": "2026-12-14T14:25:31.756Z",
   "items": [
    {
-    "time_jst": "08:50",
-    "title": "Tankan Large Manufacturers Index",
-    "impact": "high",
-    "forecast": 26
+    "time_jst": "01:30 15/12",
+    "title": "3-Month Bill Auction Allotted at High",
+    "impact": "medium",
+    "forecast": null
+   },
+   {
+    "time_jst": "01:30 15/12",
+    "title": "3-Month Bill Auction Bid-to-Cover",
+    "impact": "medium",
+    "forecast": null
    }
   ]
  }
