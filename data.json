@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T14:25:51.758Z",
+ "updated_at": "2026-12-15T11:38:35.913Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": false,
   "stale": false,
-  "fetched_at": "2026-12-14T14:25:51.758Z",
+  "fetched_at": "2026-12-15T11:38:35.913Z",
   "short_term": {
    "verdict": "CHƯA CẬP NHẬT",
    "points": null,
@@ -28,19 +28,31 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-14T14:25:31.756Z",
+  "fetched_at": "2026-12-15T11:38:15.912Z",
   "items": [
    {
-    "time_jst": "01:30 15/12",
-    "title": "3-Month Bill Auction Allotted at High",
+    "time_jst": "22:15",
+    "title": "ADP Employment Change Weekly",
     "impact": "medium",
     "forecast": null
    },
    {
-    "time_jst": "01:30 15/12",
-    "title": "3-Month Bill Auction Bid-to-Cover",
+    "time_jst": "22:30",
+    "title": "NY Empire State Manufacturing Index",
     "impact": "medium",
-    "forecast": null
+    "forecast": 9.5
+   },
+   {
+    "time_jst": "22:30",
+    "title": "PPI MoM",
+    "impact": "high",
+    "forecast": -0.2
+   },
+   {
+    "time_jst": "02:00 16/12",
+    "title": "NOPA Soybean Oil Stocks",
+    "impact": "medium",
+    "forecast": 1.207
    }
   ]
  }
