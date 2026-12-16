@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T16:15:44.068Z",
+ "updated_at": "2026-12-16T23:11:44.671Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": false,
   "stale": false,
-  "fetched_at": "2026-12-16T16:15:44.068Z",
+  "fetched_at": "2026-12-16T23:11:44.671Z",
   "short_term": {
    "verdict": "CHƯA CẬP NHẬT",
    "points": null,
@@ -28,7 +28,32 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-16T16:15:24.068Z",
-  "items": []
+  "fetched_at": "2026-12-16T23:11:24.671Z",
+  "items": [
+   {
+    "time_jst": "19:00",
+    "title": "HICP Excluding Tobacco",
+    "impact": "medium",
+    "forecast": null
+   },
+   {
+    "time_jst": "22:15",
+    "title": "Deposit Facility Rate",
+    "impact": "high",
+    "forecast": 2.75
+   },
+   {
+    "time_jst": "22:15",
+    "title": "ECB — quyết định lãi suất",
+    "impact": "high",
+    "forecast": 2.9
+   },
+   {
+    "time_jst": "22:30",
+    "title": "United States-Imports/Exports-Export Pric…",
+    "impact": "medium",
+    "forecast": null
+   }
+  ]
  }
 }
