@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T10:24:35.873Z",
+ "updated_at": "2026-12-17T16:50:55.219Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": false,
   "stale": false,
-  "fetched_at": "2026-12-17T10:24:35.873Z",
+  "fetched_at": "2026-12-17T16:50:55.219Z",
   "short_term": {
    "verdict": "CHƯA CẬP NHẬT",
    "points": null,
@@ -28,31 +28,31 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-17T10:24:15.873Z",
+  "fetched_at": "2026-12-17T16:50:35.219Z",
   "items": [
    {
-    "time_jst": "19:00",
-    "title": "HICP Excluding Tobacco",
+    "time_jst": "01:30",
+    "title": "4-Week Bill Auction Allotted at High",
     "impact": "medium",
     "forecast": null
    },
    {
-    "time_jst": "22:15",
-    "title": "Deposit Facility Rate",
-    "impact": "high",
-    "forecast": 2.75
-   },
-   {
-    "time_jst": "22:15",
-    "title": "ECB — quyết định lãi suất",
-    "impact": "high",
-    "forecast": 2.9
-   },
-   {
-    "time_jst": "22:30",
-    "title": "United States-Imports/Exports-Export Pric…",
+    "time_jst": "01:30",
+    "title": "4-Week Bill Auction Bid-to-Cover",
     "impact": "medium",
     "forecast": null
+   },
+   {
+    "time_jst": "08:30",
+    "title": "Inflation Rate YoY",
+    "impact": "high",
+    "forecast": null
+   },
+   {
+    "time_jst": "11:30",
+    "title": "Interest Rate",
+    "impact": "high",
+    "forecast": 1.5
    }
   ]
  }
