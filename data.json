@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T12:29:14.432Z",
+ "updated_at": "2026-12-18T17:51:49.551Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": false,
   "stale": false,
-  "fetched_at": "2026-12-18T12:29:14.432Z",
+  "fetched_at": "2026-12-18T17:51:49.550Z",
   "short_term": {
    "verdict": "CHƯA CẬP NHẬT",
    "points": null,
@@ -28,22 +28,10 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-18T12:28:54.432Z",
+  "fetched_at": "2026-12-18T17:51:29.551Z",
   "items": [
    {
-    "time_jst": "22:30",
-    "title": "Current Account",
-    "impact": "medium",
-    "forecast": -320
-   },
-   {
-    "time_jst": "00:00 19/12",
-    "title": "Michigan Consumer Sentiment Final",
-    "impact": "medium",
-    "forecast": 55.7
-   },
-   {
-    "time_jst": "04:00 19/12",
+    "time_jst": "04:00",
     "title": "Baker Hughes Gas Rig Count",
     "impact": "medium",
     "forecast": null
