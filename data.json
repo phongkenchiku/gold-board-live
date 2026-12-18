@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T00:39:24.397Z",
+ "updated_at": "2026-12-18T05:57:18.100Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -14,48 +14,22 @@
    "verdict": "ĐỠ GIÁ"
   },
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
-  "ok": true,
+  "ok": false,
   "stale": false,
-  "fetched_at": "2026-12-18T00:39:24.397Z",
+  "fetched_at": "2026-12-18T05:57:18.100Z",
   "short_term": {
-   "verdict": "ĐÈ GIÁ",
-   "points": -2,
-   "usd": {
-    "label": "USD broad",
-    "value": 125.1602,
-    "change": -0.043,
-    "date": "2026-12-11",
-    "source": "FRED DTWEXBGS"
-   },
-   "us10y": {
-    "label": "Lợi suất Mỹ 10Y",
-    "value": 4.9,
-    "change": 0.06,
-    "unit": "%",
-    "date": "2026-12-16",
-    "source": "FRED DGS10"
-   },
-   "real10y": {
-    "label": "Lợi suất thực 10Y",
-    "value": 2.81,
-    "change": 0.04,
-    "unit": "%",
-    "date": "2026-12-16",
-    "source": "FRED DFII10"
-   }
+   "verdict": "CHƯA CẬP NHẬT",
+   "points": null,
+   "usd": null,
+   "us10y": null,
+   "real10y": null
   }
  },
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-18T00:39:24.138Z",
+  "fetched_at": "2026-12-18T05:56:58.100Z",
   "items": [
-   {
-    "time_jst": "11:30",
-    "title": "Interest Rate",
-    "impact": "high",
-    "forecast": 1.5
-   },
    {
     "time_jst": "18:00",
     "title": "Current Account s.a",
@@ -73,6 +47,12 @@
     "title": "Current Account",
     "impact": "medium",
     "forecast": -320
+   },
+   {
+    "time_jst": "00:00 19/12",
+    "title": "Michigan Consumer Sentiment Final",
+    "impact": "medium",
+    "forecast": 55.7
    }
   ]
  }
