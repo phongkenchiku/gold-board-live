@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T21:02:57.081Z",
+ "updated_at": "2026-12-18T00:39:24.397Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,10 +16,10 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-17T21:02:57.048Z",
+  "fetched_at": "2026-12-18T00:39:24.397Z",
   "short_term": {
-   "verdict": "TRUNG TÍNH",
-   "points": 0,
+   "verdict": "ĐÈ GIÁ",
+   "points": -2,
    "usd": {
     "label": "USD broad",
     "value": 125.1602,
@@ -29,18 +29,18 @@
    },
    "us10y": {
     "label": "Lợi suất Mỹ 10Y",
-    "value": 4.84,
-    "change": -0.02,
+    "value": 4.9,
+    "change": 0.06,
     "unit": "%",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "source": "FRED DGS10"
    },
    "real10y": {
     "label": "Lợi suất thực 10Y",
-    "value": 2.77,
-    "change": -0.01,
+    "value": 2.81,
+    "change": 0.04,
     "unit": "%",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "source": "FRED DFII10"
    }
   }
@@ -48,14 +48,8 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-17T21:02:56.711Z",
+  "fetched_at": "2026-12-18T00:39:24.138Z",
   "items": [
-   {
-    "time_jst": "08:30",
-    "title": "Inflation Rate YoY",
-    "impact": "high",
-    "forecast": null
-   },
    {
     "time_jst": "11:30",
     "title": "Interest Rate",
@@ -73,6 +67,12 @@
     "title": "Construction Output MoM",
     "impact": "medium",
     "forecast": null
+   },
+   {
+    "time_jst": "22:30",
+    "title": "Current Account",
+    "impact": "medium",
+    "forecast": -320
    }
   ]
  }
