@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T19:11:58.361Z",
+ "updated_at": "2026-12-20T22:31:30.238Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": false,
   "stale": false,
-  "fetched_at": "2026-12-20T19:11:58.361Z",
+  "fetched_at": "2026-12-20T22:31:30.238Z",
   "short_term": {
    "verdict": "CHƯA CẬP NHẬT",
    "points": null,
@@ -26,9 +26,16 @@
   }
  },
  "news": {
-  "ok": false,
+  "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-20T19:11:38.361Z",
-  "items": []
+  "fetched_at": "2026-12-20T22:31:10.238Z",
+  "items": [
+   {
+    "time_jst": "22:30",
+    "title": "Chicago Fed National Activity Index",
+    "impact": "medium",
+    "forecast": null
+   }
+  ]
  }
 }
