@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T07:55:59.071Z",
+ "updated_at": "2026-12-21T17:48:19.525Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,10 +16,10 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-21T07:55:59.006Z",
+  "fetched_at": "2026-12-21T17:48:19.460Z",
   "short_term": {
-   "verdict": "ĐÈ GIÁ",
-   "points": -2,
+   "verdict": "TRUNG TÍNH",
+   "points": -1,
    "usd": {
     "label": "USD broad",
     "value": 125.1602,
@@ -35,45 +35,13 @@
     "date": "2026-12-17",
     "source": "FRED DGS10"
    },
-   "real10y": {
-    "label": "Lợi suất thực 10Y",
-    "value": 2.86,
-    "change": 0.05,
-    "unit": "%",
-    "date": "2026-12-17",
-    "source": "FRED DFII10"
-   }
+   "real10y": null
   }
  },
  "news": {
-  "ok": true,
+  "ok": false,
   "stale": false,
-  "fetched_at": "2026-12-21T07:55:58.879Z",
-  "items": [
-   {
-    "time_jst": "22:30",
-    "title": "Chicago Fed National Activity Index",
-    "impact": "medium",
-    "forecast": null
-   },
-   {
-    "time_jst": "00:00 22/12",
-    "title": "Niềm tin tiêu dùng Mỹ",
-    "impact": "medium",
-    "forecast": -16.6
-   },
-   {
-    "time_jst": "01:30 22/12",
-    "title": "3-Month Bill Auction Allotted at High",
-    "impact": "medium",
-    "forecast": null
-   },
-   {
-    "time_jst": "01:30 22/12",
-    "title": "3-Month Bill Auction Bid-to-Cover",
-    "impact": "medium",
-    "forecast": null
-   }
-  ]
+  "fetched_at": "2026-12-21T17:48:19.305Z",
+  "items": []
  }
 }
