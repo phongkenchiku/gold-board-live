@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T01:35:11.635Z",
+ "updated_at": "2026-12-21T07:55:59.071Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -14,21 +14,41 @@
    "verdict": "ĐỠ GIÁ"
   },
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
-  "ok": false,
+  "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-21T01:35:11.635Z",
+  "fetched_at": "2026-12-21T07:55:59.006Z",
   "short_term": {
-   "verdict": "CHƯA CẬP NHẬT",
-   "points": null,
-   "usd": null,
-   "us10y": null,
-   "real10y": null
+   "verdict": "ĐÈ GIÁ",
+   "points": -2,
+   "usd": {
+    "label": "USD broad",
+    "value": 125.1602,
+    "change": -0.043,
+    "date": "2026-12-11",
+    "source": "FRED DTWEXBGS"
+   },
+   "us10y": {
+    "label": "Lợi suất Mỹ 10Y",
+    "value": 4.99,
+    "change": 0.09,
+    "unit": "%",
+    "date": "2026-12-17",
+    "source": "FRED DGS10"
+   },
+   "real10y": {
+    "label": "Lợi suất thực 10Y",
+    "value": 2.86,
+    "change": 0.05,
+    "unit": "%",
+    "date": "2026-12-17",
+    "source": "FRED DFII10"
+   }
   }
  },
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-21T01:34:51.636Z",
+  "fetched_at": "2026-12-21T07:55:58.879Z",
   "items": [
    {
     "time_jst": "22:30",
