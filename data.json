@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T14:54:32.576Z",
+ "updated_at": "2026-12-22T20:44:44.245Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-22T14:54:32.489Z",
+  "fetched_at": "2026-12-22T20:44:44.231Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
    "points": -1,
@@ -48,29 +48,23 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-22T14:54:32.371Z",
+  "fetched_at": "2026-12-22T20:44:44.066Z",
   "items": [
    {
-    "time_jst": "00:00 23/12",
-    "title": "Niềm tin tiêu dùng Mỹ",
+    "time_jst": "06:30",
+    "title": "API Crude Oil Stock Change",
     "impact": "medium",
-    "forecast": 102
+    "forecast": -1
    },
    {
-    "time_jst": "01:30 23/12",
-    "title": "52-Week Bill Auction Allotted at High",
-    "impact": "medium",
-    "forecast": null
-   },
-   {
-    "time_jst": "01:30 23/12",
-    "title": "52-Week Bill Auction Bid-to-Cover",
+    "time_jst": "21:00",
+    "title": "MBA 5/1 ARM Contract Rate",
     "impact": "medium",
     "forecast": null
    },
    {
-    "time_jst": "03:00 23/12",
-    "title": "5-Year TIPS Auction Allotted at High",
+    "time_jst": "21:00",
+    "title": "MBA 5/1 ARM Effective Rate",
     "impact": "medium",
     "forecast": null
    }
