@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T06:59:34.088Z",
+ "updated_at": "2026-12-23T14:48:03.198Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-23T06:59:34.059Z",
+  "fetched_at": "2026-12-23T14:48:03.198Z",
   "short_term": {
    "verdict": "ĐÈ GIÁ",
    "points": -3,
@@ -48,29 +48,29 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-23T06:59:33.721Z",
+  "fetched_at": "2026-12-23T14:48:03.081Z",
   "items": [
    {
-    "time_jst": "21:00",
-    "title": "MBA 5/1 ARM Contract Rate",
+    "time_jst": "00:00 24/12",
+    "title": "New Home Sales",
+    "impact": "medium",
+    "forecast": 0.65
+   },
+   {
+    "time_jst": "00:00 24/12",
+    "title": "New Home Sales MoM",
     "impact": "medium",
     "forecast": null
    },
    {
-    "time_jst": "21:00",
-    "title": "MBA 5/1 ARM Effective Rate",
+    "time_jst": "00:30 24/12",
+    "title": "EIA Ethanol Production",
     "impact": "medium",
     "forecast": null
    },
    {
-    "time_jst": "22:30",
-    "title": "Personal Spending MoM",
-    "impact": "high",
-    "forecast": 0.3
-   },
-   {
-    "time_jst": "22:30",
-    "title": "PCE Services Prices ex Energy & Housing M…",
+    "time_jst": "00:30 24/12",
+    "title": "EIA Ethanol Stocks",
     "impact": "medium",
     "forecast": null
    }
