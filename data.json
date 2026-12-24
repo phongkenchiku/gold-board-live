@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T14:56:21.317Z",
+ "updated_at": "2026-12-24T20:33:14.282Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-24T14:56:21.317Z",
+  "fetched_at": "2026-12-24T20:33:14.215Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
    "points": -1,
@@ -48,20 +48,7 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-24T14:56:21.045Z",
-  "items": [
-   {
-    "time_jst": "00:00 25/12",
-    "title": "4-Week Bill Auction Allotted at High",
-    "impact": "medium",
-    "forecast": null
-   },
-   {
-    "time_jst": "00:00 25/12",
-    "title": "4-Week Bill Auction Bid-to-Cover",
-    "impact": "medium",
-    "forecast": null
-   }
-  ]
+  "fetched_at": "2026-12-24T20:33:14.093Z",
+  "items": []
  }
 }
