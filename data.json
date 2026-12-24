@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T20:31:03.383Z",
+ "updated_at": "2026-12-24T00:54:58.762Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,10 +16,10 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-23T20:31:03.365Z",
+  "fetched_at": "2026-12-24T00:54:58.735Z",
   "short_term": {
-   "verdict": "ĐÈ GIÁ",
-   "points": -3,
+   "verdict": "TRUNG TÍNH",
+   "points": -1,
    "usd": {
     "label": "USD broad",
     "value": 125.8799,
@@ -30,17 +30,17 @@
    "us10y": {
     "label": "Lợi suất Mỹ 10Y",
     "value": 5.02,
-    "change": 0.04,
+    "change": 0,
     "unit": "%",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "source": "FRED DGS10"
    },
    "real10y": {
     "label": "Lợi suất thực 10Y",
-    "value": 2.87,
-    "change": 0.03,
+    "value": 2.86,
+    "change": -0.01,
     "unit": "%",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "source": "FRED DFII10"
    }
   }
@@ -48,7 +48,20 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-23T20:31:03.077Z",
-  "items": []
+  "fetched_at": "2026-12-24T00:54:58.503Z",
+  "items": [
+   {
+    "time_jst": "00:00 25/12",
+    "title": "4-Week Bill Auction Allotted at High",
+    "impact": "medium",
+    "forecast": null
+   },
+   {
+    "time_jst": "00:00 25/12",
+    "title": "4-Week Bill Auction Bid-to-Cover",
+    "impact": "medium",
+    "forecast": null
+   }
+  ]
  }
 }
