@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T20:09:00.106Z",
+ "updated_at": "2026-12-27T23:58:12.575Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-27T20:09:00.106Z",
+  "fetched_at": "2026-12-27T23:58:12.575Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
    "points": -1,
@@ -48,7 +48,26 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-27T20:08:59.821Z",
-  "items": []
+  "fetched_at": "2026-12-27T23:58:12.482Z",
+  "items": [
+   {
+    "time_jst": "22:30",
+    "title": "Retail Inventories Ex Autos MoM Adv",
+    "impact": "medium",
+    "forecast": null
+   },
+   {
+    "time_jst": "22:30",
+    "title": "Wholesale Inventories MoM Adv",
+    "impact": "medium",
+    "forecast": null
+   },
+   {
+    "time_jst": "00:30 29/12",
+    "title": "Dallas Fed Manufacturing Index",
+    "impact": "medium",
+    "forecast": null
+   }
+  ]
  }
 }
