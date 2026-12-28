@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T05:59:13.886Z",
+ "updated_at": "2026-12-28T16:20:52.199Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-28T05:59:13.849Z",
+  "fetched_at": "2026-12-28T16:20:52.199Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
    "points": -1,
@@ -48,29 +48,29 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-28T05:59:13.602Z",
+  "fetched_at": "2026-12-28T16:20:51.938Z",
   "items": [
    {
-    "time_jst": "22:30",
-    "title": "Retail Inventories Ex Autos MoM Adv",
+    "time_jst": "01:30",
+    "title": "6-Month Bill Auction Allotted at High",
     "impact": "medium",
     "forecast": null
    },
    {
-    "time_jst": "22:30",
-    "title": "Wholesale Inventories MoM Adv",
+    "time_jst": "01:30",
+    "title": "6-Month Bill Auction Bid-to-Cover",
     "impact": "medium",
     "forecast": null
    },
    {
-    "time_jst": "00:30 29/12",
-    "title": "Dallas Fed Manufacturing Index",
+    "time_jst": "03:00",
+    "title": "2-Year Note Auction Allotted at High",
     "impact": "medium",
     "forecast": null
    },
    {
-    "time_jst": "01:30 29/12",
-    "title": "3-Month Bill Auction Allotted at High",
+    "time_jst": "03:00",
+    "title": "2-Year Note Auction Bid-to-Cover",
     "impact": "medium",
     "forecast": null
    }
