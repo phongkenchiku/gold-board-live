@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T16:27:56.198Z",
+ "updated_at": "2026-12-29T22:21:14.290Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-29T16:27:56.198Z",
+  "fetched_at": "2026-12-29T22:21:14.290Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
    "points": 1,
@@ -30,17 +30,17 @@
    "us10y": {
     "label": "Lợi suất Mỹ 10Y",
     "value": 5.04,
-    "change": 0.01,
+    "change": 0,
     "unit": "%",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "source": "FRED DGS10"
    },
    "real10y": {
     "label": "Lợi suất thực 10Y",
     "value": 2.87,
-    "change": 0.01,
+    "change": 0,
     "unit": "%",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "source": "FRED DFII10"
    }
   }
@@ -48,25 +48,13 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-29T16:27:55.791Z",
+  "fetched_at": "2026-12-29T22:21:14.117Z",
   "items": [
    {
-    "time_jst": "03:00",
-    "title": "7-Year Note Auction Allotted at High",
+    "time_jst": "18:00",
+    "title": "M3 Money Supply Annual Growth",
     "impact": "medium",
-    "forecast": null
-   },
-   {
-    "time_jst": "03:00",
-    "title": "7-Year Note Auction Bid-to-Cover",
-    "impact": "medium",
-    "forecast": null
-   },
-   {
-    "time_jst": "06:30",
-    "title": "API Crude Oil Stock Change",
-    "impact": "medium",
-    "forecast": -2.1
+    "forecast": 3.4
    }
   ]
  }
