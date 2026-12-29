@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T00:45:27.110Z",
+ "updated_at": "2026-12-29T08:00:00.181Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-29T00:45:27.110Z",
+  "fetched_at": "2026-12-29T08:00:00.150Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
    "points": 1,
@@ -48,7 +48,7 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-29T00:45:26.975Z",
+  "fetched_at": "2026-12-29T08:00:00.079Z",
   "items": [
    {
     "time_jst": "23:00",
@@ -61,6 +61,18 @@
     "title": "S&P/Case-Shiller Home Price YoY",
     "impact": "medium",
     "forecast": 2.4
+   },
+   {
+    "time_jst": "03:00 30/12",
+    "title": "7-Year Note Auction Allotted at High",
+    "impact": "medium",
+    "forecast": null
+   },
+   {
+    "time_jst": "03:00 30/12",
+    "title": "7-Year Note Auction Bid-to-Cover",
+    "impact": "medium",
+    "forecast": null
    }
   ]
  }
