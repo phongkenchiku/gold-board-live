@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T10:30:44.625Z",
+ "updated_at": "2026-12-30T18:06:23.902Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-30T10:30:44.545Z",
+  "fetched_at": "2026-12-30T18:06:23.812Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
    "points": 1,
@@ -48,28 +48,10 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-30T10:30:44.367Z",
+  "fetched_at": "2026-12-30T18:06:23.645Z",
   "items": [
    {
-    "time_jst": "23:45",
-    "title": "PMI Chicago (Mỹ)",
-    "impact": "medium",
-    "forecast": 56
-   },
-   {
-    "time_jst": "00:30 31/12",
-    "title": "EIA Ethanol Production",
-    "impact": "medium",
-    "forecast": null
-   },
-   {
-    "time_jst": "00:30 31/12",
-    "title": "EIA Ethanol Stocks",
-    "impact": "medium",
-    "forecast": null
-   },
-   {
-    "time_jst": "04:00 31/12",
+    "time_jst": "04:00",
     "title": "Baker Hughes Gas Rig Count",
     "impact": "medium",
     "forecast": null
