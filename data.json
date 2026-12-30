@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T22:21:14.290Z",
+ "updated_at": "2026-12-30T02:56:28.365Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-29T22:21:14.290Z",
+  "fetched_at": "2026-12-30T02:56:28.365Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
    "points": 1,
@@ -48,13 +48,31 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-29T22:21:14.117Z",
+  "fetched_at": "2026-12-30T02:56:28.029Z",
   "items": [
    {
     "time_jst": "18:00",
     "title": "M3 Money Supply Annual Growth",
     "impact": "medium",
     "forecast": 3.4
+   },
+   {
+    "time_jst": "23:45",
+    "title": "PMI Chicago (Mỹ)",
+    "impact": "medium",
+    "forecast": 56
+   },
+   {
+    "time_jst": "00:30 31/12",
+    "title": "EIA Ethanol Production",
+    "impact": "medium",
+    "forecast": null
+   },
+   {
+    "time_jst": "00:30 31/12",
+    "title": "EIA Ethanol Stocks",
+    "impact": "medium",
+    "forecast": null
    }
   ]
  }
