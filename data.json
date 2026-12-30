@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T18:06:23.902Z",
+ "updated_at": "2026-12-30T23:40:08.977Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,10 +16,10 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-30T18:06:23.812Z",
+  "fetched_at": "2026-12-30T23:40:08.805Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
-   "points": 1,
+   "points": 0,
    "usd": {
     "label": "USD broad",
     "value": 125.3748,
@@ -29,18 +29,18 @@
    },
    "us10y": {
     "label": "Lợi suất Mỹ 10Y",
-    "value": 5.04,
-    "change": 0,
+    "value": 5.07,
+    "change": 0.03,
     "unit": "%",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "source": "FRED DGS10"
    },
    "real10y": {
     "label": "Lợi suất thực 10Y",
-    "value": 2.87,
-    "change": 0,
+    "value": 2.89,
+    "change": 0.02,
     "unit": "%",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "source": "FRED DFII10"
    }
   }
@@ -48,11 +48,17 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-30T18:06:23.645Z",
+  "fetched_at": "2026-12-30T23:40:08.710Z",
   "items": [
    {
-    "time_jst": "04:00",
-    "title": "Baker Hughes Gas Rig Count",
+    "time_jst": "22:30",
+    "title": "USDA Pork Net Export Sales",
+    "impact": "medium",
+    "forecast": null
+   },
+   {
+    "time_jst": "22:30",
+    "title": "USDA Pork Gross Export Sales",
     "impact": "medium",
     "forecast": null
    }
