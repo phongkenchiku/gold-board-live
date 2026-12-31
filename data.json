@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T12:04:26.594Z",
+ "updated_at": "2026-12-31T19:54:51.492Z",
  "macro": {
   "long_term": {
    "central_bank_net_buy_tonnes": 321,
@@ -16,7 +16,7 @@
   "sources": "USD/lợi suất: FRED · Dài hạn: World Gold Council",
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-31T12:04:26.594Z",
+  "fetched_at": "2026-12-31T19:54:51.458Z",
   "short_term": {
    "verdict": "TRUNG TÍNH",
    "points": 0,
@@ -48,32 +48,7 @@
  "news": {
   "ok": true,
   "stale": false,
-  "fetched_at": "2026-12-31T12:04:26.232Z",
-  "items": [
-   {
-    "time_jst": "22:30",
-    "title": "USDA Pork Net Export Sales",
-    "impact": "medium",
-    "forecast": null
-   },
-   {
-    "time_jst": "22:30",
-    "title": "USDA Pork Gross Export Sales",
-    "impact": "medium",
-    "forecast": null
-   },
-   {
-    "time_jst": "00:00 01/01",
-    "title": "4-Week Bill Auction Allotted at High",
-    "impact": "medium",
-    "forecast": null
-   },
-   {
-    "time_jst": "00:00 01/01",
-    "title": "4-Week Bill Auction Bid-to-Cover",
-    "impact": "medium",
-    "forecast": null
-   }
-  ]
+  "fetched_at": "2026-12-31T19:54:51.380Z",
+  "items": []
  }
 }
